@@ -1,0 +1,14 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/U-Tad/Real-Time-Combat-Prototype/RTC_Prototype/Content/NewMap.umap",
+				"C:/U-Tad/Real-Time-Combat-Prototype/RTC_Prototype/Content/RTC.umap",
+				"C:/U-Tad/Real-Time-Combat-Prototype/RTC_Prototype/Content/Levels/RTC.umap"
+			]
+		}
+	]
+}
